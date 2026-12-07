@@ -12,6 +12,10 @@
 - **The seed is the piece.** The same seed and the same controls draw the same picture, in this browser and in a shared link.
 - **A studio you can play.** Mutate a piece, fuse a second pattern over it, or push the drawing around with the pointer.
 
+![The home page. Red Circle, a featured Bauhaus piece, sits beside the title, and the catalog starts underneath.](docs/images/hero.jpg)
+
+The home page. **Red Circle**, a featured Bauhaus piece, sits beside the title. **Create** starts a new composition. **Remix featured** opens that piece in the studio. The catalog starts underneath.
+
 ## Quick start
 
 Use npm and Node.js 22.
@@ -25,15 +29,23 @@ Open [Entropy locally](http://localhost:3000). Choose **Create** for a new piece
 
 ## Screens
 
-The home page opens on a featured piece, then a wall of the catalog. Family chips and collection covers scroll sideways. Three moods follow the wall: Quiet Geometry, Bold Color, and Radial Studies.
+![The studio. A Truchet tiling fills the canvas, with Surprise Me, Mutate, export, and share along the bottom, and the pattern families in a side panel.](docs/images/studio.jpg)
 
 The studio is one canvas and a panel of controls. Density, chaos, curvature, palette, symmetry, and motion all rewrite the same seed. **Surprise Me** jumps to a new composition. **Mutate** nudges the unlocked controls. Gravity and Brush are pointer modes: drag to bias the next mutation, or draw a stroke that becomes part of the seed. Export writes a PNG, an SVG when the family allows it, or a short WebM.
 
+![Explore. Family, mood, and palette filters sit above a wall of seeded pieces.](docs/images/explore.jpg)
+
 Explore is an endless wall. Filter by family, mood, or palette, then open a piece. Remix sends it to the studio. Copy keeps a link. Save stores it in this browser.
+
+![Evolve. One Truchet parent and a row of children, each a single mutation of that parent.](docs/images/evolve.jpg)
 
 Evolve shows one parent and nine children. Each child is one operator: density, chaos, complexity, flow, rotation, symmetry, palette, seed, or layering. Pick a child and it becomes the next parent.
 
+![Learn. Six demos: seeds, a Truchet tile, Voronoi cells, rotational symmetry, domain-warped noise, and a labyrinth filling by wave-function collapse.](docs/images/learn.jpg)
+
 Learn is six short demos of the same engines the studio uses: seeds, a single Truchet tile, Voronoi sites, rotational symmetry, domain-warped noise, and a wave-function collapse that fills a labyrinth one cell at a time.
+
+![Collections. Six of the nine curated studies, including Geometry in Motion, Beautiful Chaos, and Architectural Patterns.](docs/images/collections.jpg)
 
 Collections are nine edited sets. A card still opens in the studio with its seed intact.
 
