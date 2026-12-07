@@ -17,7 +17,7 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip"
 import { useSavedSnapshot } from "@/components/saved/saved-provider"
-import { studioPath } from "@/lib/config/url"
+import { studioPath, withBasePath } from "@/lib/config/url"
 import { getEngine } from "@/lib/engine/registry"
 import { canExportSvg, downloadPng, downloadSvg, exportPresets } from "@/lib/export/raster"
 import { canRecordWebm, downloadWebm } from "@/lib/export/webm"
@@ -58,7 +58,7 @@ export function StudioToolbar() {
   const webm = useSyncExternalStore(subscribeNothing, webmEnabled, () => false)
 
   async function share() {
-    const url = `${window.location.origin}${studioPath(config)}`
+    const url = `${window.location.origin}${withBasePath(studioPath(config))}`
     await navigator.clipboard.writeText(url)
     setCopied(true)
     window.setTimeout(() => setCopied(false), 1600)

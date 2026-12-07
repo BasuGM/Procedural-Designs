@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import type { GalleryPiece } from "@/lib/catalog"
-import { studioPath } from "@/lib/config/url"
+import { studioPath, withBasePath } from "@/lib/config/url"
 import { downloadPng } from "@/lib/export/raster"
 import { generateArtwork } from "@/lib/engine/pipeline"
 import { favoriteId, toggleFavorite } from "@/lib/saved/library"
@@ -23,7 +23,7 @@ export function PieceActions({
 
   async function copyLink() {
     try {
-      await navigator.clipboard.writeText(`${window.location.origin}${studioPath(piece.config)}`)
+      await navigator.clipboard.writeText(`${window.location.origin}${withBasePath(studioPath(piece.config))}`)
       setCopied(true)
       window.setTimeout(() => setCopied(false), 1400)
     } catch {
